@@ -4,7 +4,7 @@ import { fileURLToPath } from "node:url";
 
 const ROOT = fileURLToPath(new URL("..", import.meta.url));
 const STAGING_DIR = join(ROOT, "release-staging");
-const REPO = "SmokeRaven667/onomasticon";
+const REPO = "codelands-ai/onomasticon";
 
 /**
  * Everything that has to exist under Data/modules/onomasticon/ for the module to run —

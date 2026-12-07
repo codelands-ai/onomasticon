@@ -7,15 +7,15 @@
     "minimum": "13",
     "verified": "14"
   },
-  "authors": [{ "name": "SmokeRaven667", "url": "https://github.com/SmokeRaven667" }],
+  "authors": [{ "name": "codelands-ai", "url": "https://github.com/codelands-ai" }],
   "esmodules": ["dist/onomasticon.js"],
   "styles": ["styles/onomasticon.css"],
   "languages": [{ "lang": "en", "name": "English", "path": "lang/en.json" }],
-  "url": "https://github.com/SmokeRaven667/onomasticon",
-  "manifest": "https://github.com/SmokeRaven667/onomasticon/releases/latest/download/module.json",
-  "download": "https://github.com/SmokeRaven667/onomasticon/releases/latest/download/module.zip",
-  "bugs": "https://github.com/SmokeRaven667/onomasticon/issues",
-  "readme": "https://github.com/SmokeRaven667/onomasticon#readme",
+  "url": "https://github.com/codelands-ai/onomasticon",
+  "manifest": "https://github.com/codelands-ai/onomasticon/releases/latest/download/module.json",
+  "download": "https://github.com/codelands-ai/onomasticon/releases/latest/download/module.zip",
+  "bugs": "https://github.com/codelands-ai/onomasticon/issues",
+  "readme": "https://github.com/codelands-ai/onomasticon#readme",
   "license": "LICENSE",
   "socket": false
 }
